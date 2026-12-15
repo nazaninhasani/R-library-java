@@ -1,0 +1,24 @@
+# Maven
+target/
+
+# Compiled Java files
+*.class
+build/
+out/
+
+# Runtime databases and serialized application state
+database.db
+database.db-shm
+database.db-wal
+backup.ser
+backup.ser.tmp
+
+# IDE and operating-system files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
